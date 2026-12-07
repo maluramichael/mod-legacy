@@ -3,6 +3,7 @@
 <!-- links:start -->
 [![Support me on Ko-fi](https://malura.de/assets/badge/kofi.svg)](https://malura.de/go/kofi?ref=mod-legacy)
 [![Check out my page](https://malura.de/assets/badge/malura.svg)](https://malura.de/go/site?ref=mod-legacy)
+[![Join the Discord](https://malura.de/assets/badge/discord.svg)](https://malura.de/go/discord?ref=mod-legacy)
 <!-- links:end -->
 
 An [AzerothCore](https://www.azerothcore.org/) module (WotLK 3.3.5a) that adds **account-wide
@@ -105,6 +106,8 @@ still works, and the module logs a warning at startup.
 
 Clone into your AzerothCore `modules/` directory, apply the SQL file above to your world
 database, and rebuild the worldserver.
+
+Bugs, questions, ideas: come to the [Discord](https://malura.de/go/discord?ref=mod-legacy).
 
 ## Optional client addon
 
